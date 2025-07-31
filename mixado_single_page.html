@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mixado - All Services. One Mix.</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #191970;
+            color: white;
+            padding: 1em;
+            text-align: center;
+        }
+        nav {
+            margin-top: 0.5em;
+        }
+        nav a {
+            color: white;
+            margin: 0 1em;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .hero {
+            background: linear-gradient(to right, #8A2BE2, #39FF14);
+            color: white;
+            padding: 3em 1em;
+            text-align: center;
+        }
+        .section {
+            padding: 2em 1em;
+            max-width: 1000px;
+            margin: auto;
+        }
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .service-card {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            margin: 1em;
+            padding: 1em;
+            width: 200px;
+            text-align: center;
+        }
+        .download {
+            text-align: center;
+            background-color: #191970;
+            color: white;
+            padding: 2em 1em;
+        }
+        .about {
+            background-color: #fff;
+            padding: 2em 1em;
+        }
+        .contact {
+            background-color: #eee;
+            padding: 2em 1em;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            max-width: 400px;
+            margin: auto;
+        }
+        input, textarea {
+            margin: 0.5em 0;
+            padding: 0.5em;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+        footer {
+            background-color: #191970;
+            color: white;
+            text-align: center;
+            padding: 1em;
+        }
+        @media (max-width: 600px) {
+            .services {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Mixado</h1>
+    <nav>
+        <a href="#hero">Home</a>
+        <a href="#services">Services</a>
+        <a href="#download">App</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="hero">
+    <h2>All Services. One Mix.</h2>
+    <p>Discover a smarter way to book, pay, and manage your life.</p>
+    <button style="padding: 1em; font-size: 1em; background-color: white; color: #191970; border: none; border-radius: 5px;">Get Started</button>
+</section>
+
+<section class="section" id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="service-card">Mobile Recharge</div>
+        <div class="service-card">DTH Recharge</div>
+        <div class="service-card">Electricity Bill</div>
+        <div class="service-card">Gas Booking</div>
+        <div class="service-card">Money Transfer</div>
+        <div class="service-card">AEPS</div>
+        <div class="service-card">PAN Card Services</div>
+        <div class="service-card">Insurance Payments</div>
+        <div class="service-card">Broadband Recharge</div>
+    </div>
+</section>
+
+<section class="download" id="download">
+    <h2>Download the Mixado App</h2>
+    <p>Available on App Store and Google Play</p>
+    <button style="padding: 1em; font-size: 1em; background-color: white; color: #191970; border: none; border-radius: 5px;">Download Now</button>
+</section>
+
+<section class="about" id="about">
+    <h2>About Mixado</h2>
+    <p>Mixado is a global platform offering a wide range of services from recharges to payments, all in one place. Our mission is to simplify your digital life with secure and fast solutions.</p>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit" style="padding: 1em; background-color: #191970; color: white; border: none; border-radius: 5px;">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2024 Mixado. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
