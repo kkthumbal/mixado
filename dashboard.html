@@ -1,0 +1,251 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mixado - Dashboard</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #191970;
+            color: white;
+            padding: 1em;
+            text-align: center;
+        }
+        nav {
+            margin-top: 0.5em;
+        }
+        nav a {
+            color: white;
+            margin: 0 1em;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a.active {
+            text-decoration: underline;
+        }
+        .welcome {
+            background: linear-gradient(to right, #8A2BE2, #39FF14);
+            color: white;
+            padding: 2em 1em;
+            text-align: center;
+        }
+        .section {
+            padding: 2em 1em;
+            max-width: 1000px;
+            margin: auto;
+        }
+        .stats {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .stat-card {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            margin: 1em;
+            padding: 1.5em;
+            width: 200px;
+            text-align: center;
+        }
+        .stat-card .value {
+            font-size: 1.6em;
+            font-weight: bold;
+            color: #191970;
+        }
+        .stat-card .label {
+            margin-top: 0.5em;
+            color: #666;
+        }
+        .quick-actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .action-card {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            margin: 1em;
+            padding: 1em;
+            width: 200px;
+            text-align: center;
+            cursor: pointer;
+        }
+        .action-card:hover {
+            box-shadow: 0 0 14px rgba(0,0,0,0.2);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        th, td {
+            text-align: left;
+            padding: 0.75em 1em;
+            border-bottom: 1px solid #eee;
+        }
+        th {
+            background-color: #191970;
+            color: white;
+        }
+        .status {
+            padding: 0.2em 0.6em;
+            border-radius: 4px;
+            font-size: 0.85em;
+            font-weight: bold;
+        }
+        .status.success {
+            background-color: #e6f9e6;
+            color: #1a7a1a;
+        }
+        .status.pending {
+            background-color: #fff8e0;
+            color: #8a6d00;
+        }
+        .status.failed {
+            background-color: #fde6e6;
+            color: #a11;
+        }
+        footer {
+            background-color: #191970;
+            color: white;
+            text-align: center;
+            padding: 1em;
+        }
+        @media (max-width: 600px) {
+            .stats, .quick-actions {
+                flex-direction: column;
+                align-items: center;
+            }
+            table, thead, tbody, th, td, tr {
+                display: block;
+            }
+            th {
+                display: none;
+            }
+            td {
+                border-bottom: none;
+                padding: 0.3em 1em;
+            }
+            tr {
+                margin-bottom: 1em;
+                border-bottom: 1px solid #eee;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Mixado</h1>
+    <nav>
+        <a href="mixado_single_page.html#hero">Home</a>
+        <a href="mixado_single_page.html#services">Services</a>
+        <a href="dashboard.html" class="active">Dashboard</a>
+        <a href="mixado_single_page.html#about">About</a>
+        <a href="mixado_single_page.html#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="welcome">
+    <h2>Welcome back, Karthik</h2>
+    <p>Here's what's happening with your account.</p>
+</section>
+
+<section class="section" id="stats">
+    <h2>Account Overview</h2>
+    <div class="stats">
+        <div class="stat-card">
+            <div class="value">&#8377;2,450</div>
+            <div class="label">Wallet Balance</div>
+        </div>
+        <div class="stat-card">
+            <div class="value">&#8377;6,180</div>
+            <div class="label">This Month's Spend</div>
+        </div>
+        <div class="stat-card">
+            <div class="value">37</div>
+            <div class="label">Total Transactions</div>
+        </div>
+        <div class="stat-card">
+            <div class="value">1,240</div>
+            <div class="label">Reward Points</div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="quick-actions">
+    <h2>Quick Actions</h2>
+    <div class="quick-actions">
+        <div class="action-card">Mobile Recharge</div>
+        <div class="action-card">DTH Recharge</div>
+        <div class="action-card">Electricity Bill</div>
+        <div class="action-card">Gas Booking</div>
+        <div class="action-card">Money Transfer</div>
+        <div class="action-card">Broadband Recharge</div>
+    </div>
+</section>
+
+<section class="section" id="transactions">
+    <h2>Recent Transactions</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>Service</th>
+                <th>Amount</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td data-label="Date">03 Jul 2026</td>
+                <td data-label="Service">Mobile Recharge</td>
+                <td data-label="Amount">&#8377;299</td>
+                <td data-label="Status"><span class="status success">Success</span></td>
+            </tr>
+            <tr>
+                <td data-label="Date">01 Jul 2026</td>
+                <td data-label="Service">Electricity Bill</td>
+                <td data-label="Amount">&#8377;1,120</td>
+                <td data-label="Status"><span class="status success">Success</span></td>
+            </tr>
+            <tr>
+                <td data-label="Date">28 Jun 2026</td>
+                <td data-label="Service">DTH Recharge</td>
+                <td data-label="Amount">&#8377;450</td>
+                <td data-label="Status"><span class="status pending">Pending</span></td>
+            </tr>
+            <tr>
+                <td data-label="Date">25 Jun 2026</td>
+                <td data-label="Service">Money Transfer</td>
+                <td data-label="Amount">&#8377;3,000</td>
+                <td data-label="Status"><span class="status success">Success</span></td>
+            </tr>
+            <tr>
+                <td data-label="Date">20 Jun 2026</td>
+                <td data-label="Service">Gas Booking</td>
+                <td data-label="Amount">&#8377;950</td>
+                <td data-label="Status"><span class="status failed">Failed</span></td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<footer>
+    <p>&copy; 2024 Mixado. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
